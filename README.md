@@ -8,7 +8,6 @@
 
 **Problem Statement by:** National Disaster Management Authority (NDMA)
 
-[![SIH 2025](https://img.shields.io/badge/SIH%202025-Runner%20Up-gold? style=for-the-badge)](https://sih. gov.in)
 [![PWA](https://img.shields.io/badge/PWA-Offline%20First-5A0FC8?style=for-the-badge&logo=pwa)](https://web.dev/progressive-web-apps/)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react)](https://react.dev)
 
