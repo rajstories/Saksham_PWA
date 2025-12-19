@@ -68,7 +68,7 @@ The **Capacity Building and Training (CBT) Division of NDMA** coordinates disast
 | State | Zustand / TanStack Query |
 | Offline Storage | IndexedDB, LocalForage |
 | UI | Tailwind CSS, shadcn/ui |
-| Maps | Mapbox GL / Leaflet |
+| Maps | Leaflet |
 
 ---
 
@@ -87,23 +87,6 @@ npm run dev
 ```
 
 Visit:  `http://localhost:5173`
-
----
-
-## 📸 Screenshots
-
-<!-- Add your screenshots here -->
-| Home Screen | Training Form | Offline Mode |
-|-------------|---------------|--------------|
-| ![Home](docs/home.png) | ![Form](docs/form.png) | ![Offline](docs/offline.png) |
-
----
-
-## 🔗 Related Repositories
-
-- [SAKSHAM Dashboard](https://github.com/rajstories/PROJECT-SAKSHAM) - Admin dashboard for NDMA/SDMAs
-- [SAKSHAM Telegram Bot](#) - Coming soon
-- [SAKSHAM ML Prediction](#) - Coming soon
 
 ---
 
