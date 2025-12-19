@@ -1,73 +1,119 @@
-# React + TypeScript + Vite
+# 📱 SAKSHAM PWA - Field Trainer App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<div align="center">
 
-Currently, two official plugins are available:
+**🏆 SIH Grand Finale 2025 - Runner Up**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+*Real-Time Monitoring System for Disaster Management Trainings*
 
-## React Compiler
+**Problem Statement by:** National Disaster Management Authority (NDMA)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[![SIH 2025](https://img.shields.io/badge/SIH%202025-Runner%20Up-gold? style=for-the-badge)](https://sih. gov.in)
+[![PWA](https://img.shields.io/badge/PWA-Offline%20First-5A0FC8?style=for-the-badge&logo=pwa)](https://web.dev/progressive-web-apps/)
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react)](https://react.dev)
 
-## Expanding the ESLint configuration
+</div>
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🎯 Problem Statement
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+The **Capacity Building and Training (CBT) Division of NDMA** coordinates disaster management training across India with SDMAs, ATIs, and NGOs.  However: 
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- ❌ No centralized digital platform for real-time tracking
+- ❌ Fragmented data and inconsistent reporting
+- ❌ Delays in impact assessment
+- ❌ No visibility into geographic/thematic coverage
+
+## 💡 Our Solution - SAKSHAM Ecosystem
+
+| Component | Users | Purpose |
+|-----------|-------|---------|
+| **SAKSHAM Dashboard** | NDMA/SDMAs | Analytics, GIS mapping, monitoring |
+| **SAKSHAM PWA** (this repo) | Field Trainers | Real-time data entry, offline-first |
+| **Telegram Bot** | Trainers | Quick updates, offline sync |
+| **ML Prediction** | Analysts | Disaster prediction & insights |
+
+---
+
+## ✨ Key Features
+
+### 📲 Progressive Web App
+- **Offline-First Architecture** - Works without internet, syncs when online
+- **Installable** - Add to home screen like a native app
+- **Push Notifications** - Real-time alerts and reminders
+
+### 📝 Training Management
+- Submit training reports with photos, attendance, location
+- Multi-language support for pan-India deployment
+- QR-based attendance tracking
+
+### 🗺️ GIS Integration
+- Auto-capture training location
+- Visualize training spread on maps
+- District/State level coverage tracking
+
+### 🔄 Sync & Offline
+- Local-first database with IndexedDB
+- Background sync when connectivity restores
+- Conflict resolution for multi-device usage
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Frontend | React 18, TypeScript, Vite |
+| PWA | Workbox, Service Workers |
+| State | Zustand / TanStack Query |
+| Offline Storage | IndexedDB, LocalForage |
+| UI | Tailwind CSS, shadcn/ui |
+| Maps | Mapbox GL / Leaflet |
+
+---
+
+## 🚀 Quick Start
+
+```bash
+# Clone repository
+git clone https://github.com/rajstories/Saksham_PWA.git
+cd Saksham_PWA
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Visit:  `http://localhost:5173`
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 📸 Screenshots
+
+<!-- Add your screenshots here -->
+| Home Screen | Training Form | Offline Mode |
+|-------------|---------------|--------------|
+| ![Home](docs/home.png) | ![Form](docs/form.png) | ![Offline](docs/offline.png) |
+
+---
+
+## 🔗 Related Repositories
+
+- [SAKSHAM Dashboard](https://github.com/rajstories/PROJECT-SAKSHAM) - Admin dashboard for NDMA/SDMAs
+- [SAKSHAM Telegram Bot](#) - Coming soon
+- [SAKSHAM ML Prediction](#) - Coming soon
+
+---
+
+## 👥 Team
+
+Built with ❤️ for **Smart India Hackathon 2025 Grand Finale**
+
+---
+
+## 📄 License
+
+MIT License - See [LICENSE](LICENSE) for details
